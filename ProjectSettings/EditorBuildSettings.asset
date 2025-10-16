@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 0
+    path: Assets/Scenes/Area_1.unity
+    guid: 456383151e7435549a3203aa0abc2f18
+  - enabled: 1
+    path: Assets/Scenes/Starterhub.unity
+    guid: 47d2766343ccc114c881ed8a702c24cf
+  - enabled: 1
+    path: Assets/Scenes/Soccer.unity
+    guid: fd02924f38eb0b34691d675ad146e117
+  - enabled: 1
+    path: Assets/Scenes/HandInteractionScene.unity
+    guid: 3f7d7be9462492741a4dd63bac7504a5
+  - enabled: 1
+    path: Assets/Scenes/Game 2.unity
+    guid: 91055cf7efc9a3b49ba0242859c2a1a8
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 7947433585473fa4383902b2ce7b061a
+  m_configObjects:
+    Unity.XR.OpenVR.Settings: {fileID: 11400000, guid: dafc578bb30705849b57cb16df2e41b7,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 20f5e2cc917f847408724e6fc49a05e9,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: f6b1b42037912974293b1312eebf8781,
+      type: 2}
